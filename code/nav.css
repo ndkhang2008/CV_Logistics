@@ -1,0 +1,120 @@
+:root {
+    --text-color: #F3F4F6;
+    --highlight-color: #00E5FF;
+    --text-highlight-color: #12bbce; 
+}
+
+body {
+    margin: 0;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #16353dc4;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color:#2a9fac; 
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #0bc3d8;
+}
+/* HEADER */
+.header {
+    width: 100%;
+    position: fixed;
+    background-image: linear-gradient(#1d5a6142, #1d5a6142);
+    background-size: 100% 0%; 
+    background-position: top; 
+    background-repeat: no-repeat;
+    transition: background-size 0.3s ease-out;
+    box-shadow: 0px 0px 0px #166f7a54;;
+    z-index: 10;
+}
+
+#header.scrolled {
+    background-size: 100% 100%;
+    box-shadow: 0px 6px 8px #166f7a54;
+    transition: background-size 0.3s ease-out, box-shadow 0.4s ease-in 0.25s;
+}
+
+.container, .header_menu, .header_item--link {
+    display: flex;
+}
+
+.container {
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 8%;
+    backdrop-filter: blur(5px)
+}
+
+.header_logo, .header_item--link, .header_item--link--github {
+    align-items: center;
+}
+
+.header_logo {
+    margin-right: 60px;
+}
+
+.header_item--link, .header_item--link--github {
+    justify-content: center;
+    padding: 0 20px;
+    flex-wrap: wrap;
+    color: var(--text-color);
+    text-decoration: none;
+    position: relative;
+    font-size: 20px;
+}
+
+.header_item--link::before {
+    content: '';
+    width: 68%;
+    height: 3.5px;
+    background-color: var(--highlight-color);
+    border-radius: 30px;
+    position: absolute;
+    bottom: 0;
+    left: 20.5px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease-in-out
+}
+
+.header_item--link:hover.header_item--link::before {
+    transform: scaleX(1);
+}
+
+.header_item--icon {
+    margin-right: 2px;
+}
+
+.header_item--link--github {
+    margin-left: 16px;
+    padding: 6px 14px;
+    background-color: #1d555b;
+    border-radius: 12px;
+    border: 0.6px solid;
+    border-color: #0bc3d8;
+    transition: transform 0.3s ease-in, background-color 0.3s ease ;
+}
+
+.header_item--link--github:hover {
+    transform: translateY(-1.5px);
+    background-color: #1b7781;
+    border-color: var(--highlight-color);
+}
+
+.header_item--link--github .header_item--icon {
+    margin-right: -3px;
+}
+
+.header_item--name {
+    margin: 0;
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body {
+    background-color: #1a1a24;
+    color: #d174d9;
+    font-family: sans-serif;
+    font-size: 3rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.cursor {
+    display: inline-block;
+    width: 3px;
+    margin-left: 2px;
+    animation: blink 0.7s infinite; /* Hiệu ứng nhấp nháy */
+    font-weight: 300;
+}
+
+/* Khi đang gõ thì con trỏ ngừng nháy */
+.cursor.typing {
+    animation: none;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+</style>
+<body>
+  <div class="container text">
+    <span class="cursor">|</span>
+</div>
+<script>
+  const textDisplay = document.querySelector('.text');
+const cursor = document.querySelector('.cursor');
+
+// Mảng chứa các câu bạn muốn hiển thị
+const phrases = ['Software Developer', 'Ruby on Rails & Go', 'Open Source Contributor'];
+let i = 0; // Vị trí của câu trong mảng
+let j = 0; // Vị trí của ký tự trong câu
+let currentPhrase = [];
+let isDeleting = false;
+
+function loop() {
+    isDeleting ? cursor.classList.remove('typing') : cursor.classList.add('typing');
+    textDisplay.innerHTML = currentPhrase.join('');
+
+    if (i < phrases.length) {
+        // Trạng thái đang GÕ
+        if (!isDeleting && j <= phrases[i].length) {
+            currentPhrase.push(phrases[i][j]);
+            j++;
+            textDisplay.innerHTML = currentPhrase.join('');
+            setTimeout(loop, 70); // Tốc độ gõ chữ (70ms)
+        }
+        // Trạng thái gõ XONG, chờ một lúc rồi XÓA
+        else if (!isDeleting && j === phrases[i].length + 1) {
+            isDeleting = true;
+            cursor.classList.remove('typing'); // Để con trỏ nhấp nháy khi tạm dừng
+            setTimeout(loop, 1500); // Dừng 1.5 giây trước khi xóa
+        }
+        // Trạng thái đang XÓA
+        else if (isDeleting && j > 0) {
+            currentPhrase.pop();
+            j--;
+            textDisplay.innerHTML = currentPhrase.join('');
+            setTimeout(loop, 40); // Tốc độ xóa nhanh hơn (40ms)
+        }
+        // Trạng thái XÓA XONG, chuyển sang câu tiếp theo
+        else if (isDeleting && j === 0) {
+            isDeleting = false;
+            i++;
+            if (i === phrases.length) {
+                i = 0; // Quay lại từ đầu nếu đã hết mảng
+            }
+            setTimeout(loop, 500); // Đợi 0.5s trước khi gõ chữ mới
+        }
+    }
+}
+
+// Bắt đầu chạy hiệu ứng
+document.addEventListener("DOMContentLoaded", () => {
+    setTimeout(loop, 500);
+});
+</script>
+</body>
+</html>

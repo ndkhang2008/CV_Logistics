@@ -6,40 +6,169 @@
     <title>Khang Nguyễn</title>
     <link rel="icon" href="./access/avarta.png">
     <link rel="stylesheet" href="./access/fontawesome-free-7.3.1-web/fontawesome-free-7.3.1-web/css/all.css">
-    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./code/index.css">
+    <link rel="stylesheet" href="./code/nav.css">
 </head>
 <body>
-    <nav class="header">
-        <div class="container">
+    <nav class="header" id="header">
+        <div class="container" id="container">
             <a href="" class="header_logo">
-                <img src="./access/logo.png" alt="" style="width: 20px; height: auto;">
+                <img src="./access/logo.png" alt="" style="width: 30px; height: auto;">
             </a>
             <div class="header_menu">
-                <a href="" class="header_item--link">
-                    <i class="fa-light fa-house"></i>
+                <a href="./index.html" class="header_item--link">
+                    <i class="header_item--icon fa-regular fa-house"></i>
                     <p class="header_item--name">Home</p>
                 </a>
-                <a href="" class="header_item--link">
-                    <i class="fa-light fa-user"></i>
+                <a href="./menu/about/index.html" class="header_item--link">
+                    <i class="header_item--icon fa-regular fa-user"></i>
                     <p class="header_item--name">About</p>
                 </a>
-                <a href="" class="header_item--link">
-                    <i class="fa-regular fa-image"></i>
+                <a href="./menu/projects/index.html" class="header_item--link">
+                    <i class="header_item--icon fa-solid fa-chart-line"></i>
                     <p class="header_item--name">Projects</p>
                 </a>
                 <a href="" class="header_item--link">
-                    <p class="header_item--name"></p>
+                    <i class="header_item--icon fa-solid fa-pen-nib"></i>
+                    <p class="header_item--name">Blogs</p>
                 </a>
-                <a href="" class="header_item--link">
-                    <p class="header_item--name"></p>
-                </a>
-                <a href="" class="header_item--link">
-                    <p class="header_item--name"></p>
-                </a>
+                <a href="https://github.com/ndkhang2008" class="header_item--link--github" target="_blank">
+                    <i class="header_item--icon fa-solid fa-code-branch"></i>
+                    <i class="fa-solid fa-star"></i>
+                </a>               
             </div>
         </div>
     </nav>
-    <div class="content"></div>
-    <div class="footer"></div>
+    <div class="content_main" id="content_main">
+        <div class="content_one">
+            <div class="content_one-wrap">
+                <div class="content_hi">
+                    <div class="content_hi_item">
+                        Hi There!
+                        <span>👋🏼</span>
+                    </div>
+                    <div class="content_hi_item">
+                        I'M 
+                        <span>KHANG NGUYEN</span>
+                    </div>
+                    <div class="content_hi_item">
+                        <span class="content_hi_item--text"></span>
+                        <span class="content_hi_item--cursor"></span>
+                    </div>
+                </div>
+                <div class="content_one--icon">
+                    <img src="./access/icon.png" alt="" 
+                        style="
+                            width: 42%; 
+                            max-width: 430px;
+                            margin-left: 20px;">
+                </div>
+            </div>
+        </div>
+        <div class="content_town">
+            <div class="contents_describe_wrap">
+                <div class="contents_describe_content">
+                    <div class="contents_describe--header">LET ME <span>INTRODUCE</span> MYSELF</div>
+                    <div class="contents_describe--content">
+                        <p>I'm a Backend Developer passionate about building reliable, maintainable services and APIs.</p>
+                        <p>My main stacks are Ruby on <span>Rails</span> and <span>Go</span>, and I also work with modern frontend tools such as <span>Vue.js</span> and utility-first CSS like <span>Tailwind</span>.</p>
+                        <p>I enjoy designing scalable architectures, working with <span>PostgreSQL</span>, <span>Redis</span>, containerization with <span>Docker</span>, and deploying on cloud platforms using CI/CD pipelines.</p>
+                        <p>Outside work, I contribute to open source, write technical notes, and explore cloud & infra tooling.</p>
+                    </div>
+                </div>
+                <div class="contents_describe_img">
+                    <img src="./access/img_content.png" alt=""
+                        style="
+                            width: 14pc;">
+                </div>               
+            </div>
+            <div class="content_contact">
+                <div class="content_contact-find">FIND ME ON</div>
+                <div class="content_contact-feel">Feel free to <span>connect</span> with me</div>
+                <div class="content_contact-icon">
+                    <a href="https://github.com/ndkhang2008" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://zalo.me/0397830885" target="_blank">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                    <a href="" target="_blank">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="" target="_blank">
+                        <i class="fa-brands fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-item">Copyright © 202<span>6</span></div>
+        <div class="footer-item">
+            <a href="https://github.com/ndkhang2008" target="_blank">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="mailto:ndkhang885@gmail.com" target="_blank">
+                <i class="fa-regular fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+<script>
+    // BACKGROUND NAV
+    window.addEventListener('scroll', function() {
+        const nav = document.getElementById('header');
+        if (window.scrollY > 25) {
+            nav.classList.add('scrolled');
+        } 
+        else {
+        nav.classList.remove('scrolled');
+        }
+    });
+    // TEXT DISPLAY
+    const textDisplay = document.querySelector('.content_hi_item--text');
+    const cursor = document.querySelector('.content_hi_item--cursor');
+    const phrases = [
+        'Software Developer',
+        'Ruby on Rails & Go', 
+        'Open Source Contributor'];
+    let i = 0;
+    let j = 0;
+    let currentPhrase = [];
+    let isDeleting = false;
+    function loop() {
+    isDeleting ? cursor.classList.remove('typing') : cursor.classList.add('typing');
+    textDisplay.innerHTML = currentPhrase.join('');
+    if (i < phrases.length) {
+        if (!isDeleting && j <= phrases[i].length) {
+                currentPhrase.push(phrases[i][j]);
+                j++;
+                textDisplay.innerHTML = currentPhrase.join('');
+                setTimeout(loop, 70);
+            }
+        else if (!isDeleting && j === phrases[i].length + 1) {
+            isDeleting = true;
+            cursor.classList.remove('typing');
+            setTimeout(loop, 1500);
+            }
+        else if (isDeleting && j > 0) {
+            currentPhrase.pop();
+            j--;
+            textDisplay.innerHTML = currentPhrase.join('');
+            setTimeout(loop, 40);
+        }
+        else if (isDeleting && j === 0) {
+            isDeleting = false;
+            i++;
+            if (i === phrases.length) {
+                i = 0
+            }
+            setTimeout(loop, 500);
+        }
+    }
+}
+document.addEventListener("DOMContentLoaded", () => {
+    setTimeout(loop, 500);
+});
+</script>
 </body>
 </html>
