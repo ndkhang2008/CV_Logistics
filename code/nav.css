@@ -1,7 +1,8 @@
 :root {
     --text-color: #F3F4F6;
     --highlight-color: #00E5FF;
-    --text-highlight-color: #12bbce; 
+    --text-highlight-color: #12bbce;
+    --background-second: #101721;
 }
 
 body {
@@ -18,23 +19,25 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-    background-color:#2a9fac; 
+    background-color: #2a9fac;
     border-radius: 8px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
     background-color: #0bc3d8;
 }
+
 /* HEADER */
 .header {
     width: 100%;
     position: fixed;
     background-image: linear-gradient(#1d5a6142, #1d5a6142);
-    background-size: 100% 0%; 
-    background-position: top; 
+    background-size: 100% 0%;
+    background-position: top;
     background-repeat: no-repeat;
     transition: background-size 0.3s ease-out;
-    box-shadow: 0px 0px 0px #166f7a54;;
+    box-shadow: 0px 0px 0px #166f7a54;
+    ;
     z-index: 10;
 }
 
@@ -44,7 +47,10 @@ body {
     transition: background-size 0.3s ease-out, box-shadow 0.4s ease-in 0.25s;
 }
 
-.container, .header_menu, .header_item--link {
+.container,
+.header_menu,
+.header_item--link,
+.header_item--link--github {
     display: flex;
 }
 
@@ -55,7 +61,10 @@ body {
     backdrop-filter: blur(5px)
 }
 
-.header_logo, .header_item--link, .header_item--link--github {
+.header_menu,
+.header_logo,
+.header_item--link,
+.header_item--link--github {
     align-items: center;
 }
 
@@ -63,7 +72,8 @@ body {
     margin-right: 60px;
 }
 
-.header_item--link, .header_item--link--github {
+.header_item--link,
+.header_item--link--github {
     justify-content: center;
     padding: 0 20px;
     flex-wrap: wrap;
@@ -75,13 +85,13 @@ body {
 
 .header_item--link::before {
     content: '';
-    width: 68%;
+    width: calc(100% - 40px);
     height: 3.5px;
     background-color: var(--highlight-color);
     border-radius: 30px;
     position: absolute;
-    bottom: 0;
-    left: 20.5px;
+    bottom: -2px;
+    left: 20px;
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.3s ease-in-out
@@ -102,7 +112,7 @@ body {
     border-radius: 12px;
     border: 0.6px solid;
     border-color: #0bc3d8;
-    transition: transform 0.3s ease-in, background-color 0.3s ease ;
+    transition: transform 0.3s ease-in, background-color 0.3s ease;
 }
 
 .header_item--link--github:hover {

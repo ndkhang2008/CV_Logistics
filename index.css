@@ -1,6 +1,7 @@
 body {
     margin: 0;
 }
+
 /* HEADER */
 .header {
     width: 100%;
@@ -8,6 +9,7 @@ body {
     background-color: rgba(0, 0, 0, 0);
     position: fixed;
 }
+
 /* CONTENT */
 .content {
     width: 100%;
@@ -15,6 +17,7 @@ body {
     background-image: url(./access/background.png);
     background-size: cover;
 }
+
 /* FOOTER */
 .footer {
     width: 100%;

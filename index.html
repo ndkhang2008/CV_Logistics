@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
     <link rel="stylesheet" href="./code/index.css">
     <link rel="stylesheet" href="./code/nav.css">
 </head>
+
 <body>
     <nav class="header" id="header">
         <div class="container" id="container">
@@ -35,69 +37,113 @@
                 <a href="https://github.com/ndkhang2008" class="header_item--link--github" target="_blank">
                     <i class="header_item--icon fa-solid fa-code-branch"></i>
                     <i class="fa-solid fa-star"></i>
-                </a>               
+                </a>
             </div>
         </div>
     </nav>
     <div class="content_main" id="content_main">
-        <div class="content_one">
-            <div class="content_one-wrap">
-                <div class="content_hi">
-                    <div class="content_hi_item">
-                        Hi There!
-                        <span>👋🏼</span>
+        <div id="section_home">
+            <div class="content_one">
+                <div class="content_one-wrap">
+                    <div class="content_hi">
+                        <div class="content_hi_item">
+                            Hi There!
+                            <span>👋🏼</span>
+                        </div>
+                        <div class="content_hi_item">
+                            I'M
+                            <span>KHANG NGUYEN</span>
+                        </div>
+                        <div class="content_hi_item">
+                            <span class="content_hi_item--text"></span>
+                            <span class="content_hi_item--cursor"></span>
+                        </div>
                     </div>
-                    <div class="content_hi_item">
-                        I'M 
-                        <span>KHANG NGUYEN</span>
-                    </div>
-                    <div class="content_hi_item">
-                        <span class="content_hi_item--text"></span>
-                        <span class="content_hi_item--cursor"></span>
+                    <div class="content_one--icon"
+                        style="flex-shrink: 0; width: 42%; max-width: 430px; margin-left: 20px;">
+                        <img src="./access/icon.png" alt="" style="width: 100%; height: auto;">
                     </div>
                 </div>
-                <div class="content_one--icon">
-                    <img src="./access/icon.png" alt="" 
-                        style="
-                            width: 42%; 
-                            max-width: 430px;
-                            margin-left: 20px;">
+            </div>
+            <div class="content_town">
+                <div class="contents_describe_wrap">
+                    <div class="contents_describe_content">
+                        <div class="contents_describe--header">LET ME <span>INTRODUCE</span> MYSELF</div>
+                        <div class="contents_describe--content">
+                            <p>I'm a Backend Developer passionate about building reliable, maintainable services and
+                                APIs.</p>
+                            <p>My main stacks are Ruby on <span>Rails</span> and <span>Go</span>, and I also work with
+                                modern frontend tools such as <span>Vue.js</span> and utility-first CSS like
+                                <span>Tailwind</span>.
+                            </p>
+                            <p>I enjoy designing scalable architectures, working with <span>PostgreSQL</span>,
+                                <span>Redis</span>, containerization with <span>Docker</span>, and deploying on cloud
+                                platforms using CI/CD pipelines.
+                            </p>
+                            <p>Outside work, I contribute to open source, write technical notes, and explore cloud &
+                                infra tooling.</p>
+                        </div>
+                    </div>
+                    <div class="contents_describe_img">
+                        <img src="./access/img_content.png" alt="" style="
+                            width: 14pc;">
+                    </div>
+                </div>
+                <div class="content_contact">
+                    <div class="content_contact-find">FIND ME ON</div>
+                    <div class="content_contact-feel">Feel free to <span>connect</span> with me</div>
+                    <div class="content_contact-icon">
+                        <a href="https://github.com/ndkhang2008" target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://zalo.me/0397830885" target="_blank">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <a href="" target="_blank">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="" target="_blank">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="content_town">
-            <div class="contents_describe_wrap">
-                <div class="contents_describe_content">
-                    <div class="contents_describe--header">LET ME <span>INTRODUCE</span> MYSELF</div>
-                    <div class="contents_describe--content">
-                        <p>I'm a Backend Developer passionate about building reliable, maintainable services and APIs.</p>
-                        <p>My main stacks are Ruby on <span>Rails</span> and <span>Go</span>, and I also work with modern frontend tools such as <span>Vue.js</span> and utility-first CSS like <span>Tailwind</span>.</p>
-                        <p>I enjoy designing scalable architectures, working with <span>PostgreSQL</span>, <span>Redis</span>, containerization with <span>Docker</span>, and deploying on cloud platforms using CI/CD pipelines.</p>
-                        <p>Outside work, I contribute to open source, write technical notes, and explore cloud & infra tooling.</p>
+
+        <!-- NỘI DUNG TRANG ABOUT (Mặc định ẩn) -->
+        <div id="section_about">
+            <div class="about_container--content">
+                <div class="about_contents">
+                    <div class="about_item--header">Know Who <span>I'M</span></div>
+                    <div class="about_item--content">
+                        <p>Hi, I'm <span>Khang Nguyen</span> based in <span>Can Tho City, Vietnam</span>.</p>
+                        <p>I'm am an Import-Export Specialist with experise in <span>documentation</span> and
+                            <span>direct
+                                liaison</span> with Customs authorities, ensuring the smooth flow of international
+                            cargo.
+                        </p>
+                        <p>I frequently work with the <span>ECUS/VNACCS</span> system, negotiate freight rates with
+                            shipping
+                            lines, and closely monitor shipment progress. My strengths lie in my attention to
+                            <span>detail</span> and my ability to quickly <span>resolve</span> issues that arise at the
+                            port.
+                        </p>
                     </div>
+                    <p class="about_item--list-title">Outside of work, I dedicate time to staying updated on new
+                        circulars and continuing to learn:</p>
+                    <ul class="about_item--list">
+                        <li class="about_item--item">Master International Trade Law (Incoterms)</li>
+                        <li class="about_item--item">Improve your English for logistics</li>
+                        <li class="about_item--item">Join communities for sharing import-export expertise</li>
+                    </ul>
                 </div>
-                <div class="contents_describe_img">
-                    <img src="./access/img_content.png" alt=""
-                        style="
-                            width: 14pc;">
-                </div>               
-            </div>
-            <div class="content_contact">
-                <div class="content_contact-find">FIND ME ON</div>
-                <div class="content_contact-feel">Feel free to <span>connect</span> with me</div>
-                <div class="content_contact-icon">
-                    <a href="https://github.com/ndkhang2008" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="https://zalo.me/0397830885" target="_blank">
-                        <i class="fa-solid fa-phone"></i>
-                    </a>
-                    <a href="" target="_blank">
-                        <i class="fa-brands fa-linkedin-in"></i>
-                    </a>
-                    <a href="" target="_blank">
-                        <i class="fa-brands fa-telegram"></i>
-                    </a>
+                <div class="about_img">
+                    <img src="./access/supply-chain-logistic02.jpg" alt="" style="">
+                    <p>"There is no problem that cannot be resolved; you simply need to understand the process."</p>
+                    <p>
+                        <i class="fa-solid fa-minus"></i>
+                        Khang Nguyen
+                    </p>
                 </div>
             </div>
         </div>
@@ -113,62 +159,82 @@
             </a>
         </div>
     </div>
-<script>
-    // BACKGROUND NAV
-    window.addEventListener('scroll', function() {
-        const nav = document.getElementById('header');
-        if (window.scrollY > 25) {
-            nav.classList.add('scrolled');
-        } 
-        else {
-        nav.classList.remove('scrolled');
-        }
-    });
-    // TEXT DISPLAY
-    const textDisplay = document.querySelector('.content_hi_item--text');
-    const cursor = document.querySelector('.content_hi_item--cursor');
-    const phrases = [
-        'Software Developer',
-        'Ruby on Rails & Go', 
-        'Open Source Contributor'];
-    let i = 0;
-    let j = 0;
-    let currentPhrase = [];
-    let isDeleting = false;
-    function loop() {
-    isDeleting ? cursor.classList.remove('typing') : cursor.classList.add('typing');
-    textDisplay.innerHTML = currentPhrase.join('');
-    if (i < phrases.length) {
-        if (!isDeleting && j <= phrases[i].length) {
-                currentPhrase.push(phrases[i][j]);
-                j++;
-                textDisplay.innerHTML = currentPhrase.join('');
-                setTimeout(loop, 70);
+    <script>
+        // BACKGROUND NAV
+        window.addEventListener('scroll', function () {
+            const nav = document.getElementById('header');
+            if (window.scrollY > 25) {
+                nav.classList.add('scrolled');
             }
-        else if (!isDeleting && j === phrases[i].length + 1) {
-            isDeleting = true;
-            cursor.classList.remove('typing');
-            setTimeout(loop, 1500);
+            else {
+                nav.classList.remove('scrolled');
             }
-        else if (isDeleting && j > 0) {
-            currentPhrase.pop();
-            j--;
+        });
+        // TEXT DISPLAY
+        const textDisplay = document.querySelector('.content_hi_item--text');
+        const cursor = document.querySelector('.content_hi_item--cursor');
+        const phrases = [
+            'Software Developer',
+            'Ruby on Rails & Go',
+            'Open Source Contributor'];
+        let i = 0;
+        let j = 0;
+        let currentPhrase = [];
+        let isDeleting = false;
+        function loop() {
+            isDeleting ? cursor.classList.remove('typing') : cursor.classList.add('typing');
             textDisplay.innerHTML = currentPhrase.join('');
-            setTimeout(loop, 40);
-        }
-        else if (isDeleting && j === 0) {
-            isDeleting = false;
-            i++;
-            if (i === phrases.length) {
-                i = 0
+            if (i < phrases.length) {
+                if (!isDeleting && j <= phrases[i].length) {
+                    currentPhrase.push(phrases[i][j]);
+                    j++;
+                    textDisplay.innerHTML = currentPhrase.join('');
+                    setTimeout(loop, 70);
+                }
+                else if (!isDeleting && j === phrases[i].length + 1) {
+                    isDeleting = true;
+                    cursor.classList.remove('typing');
+                    setTimeout(loop, 1500);
+                }
+                else if (isDeleting && j > 0) {
+                    currentPhrase.pop();
+                    j--;
+                    textDisplay.innerHTML = currentPhrase.join('');
+                    setTimeout(loop, 40);
+                }
+                else if (isDeleting && j === 0) {
+                    isDeleting = false;
+                    i++;
+                    if (i === phrases.length) {
+                        i = 0
+                    }
+                    setTimeout(loop, 500);
+                }
             }
-            setTimeout(loop, 500);
         }
-    }
-}
-document.addEventListener("DOMContentLoaded", () => {
-    setTimeout(loop, 500);
-});
-</script>
+        document.addEventListener("DOMContentLoaded", () => {
+            setTimeout(loop, 500);
+        });
+
+        // CLICK MENU
+        const homeLink = document.querySelectorAll('.header_item--link')[0];
+        const aboutLink = document.querySelectorAll('.header_item--link')[1];
+
+        const sectionHome = document.getElementById('section_home');
+        const sectionAbout = document.getElementById('section_about');
+
+        homeLink.addEventListener('click', function (e) {
+            e.preventDefault();
+            sectionHome.style.display = 'block';
+            sectionAbout.style.display = 'none';
+        });
+
+        aboutLink.addEventListener('click', function (e) {
+            e.preventDefault();
+            sectionHome.style.display = 'none';
+            sectionAbout.style.display = 'block';
+        });
+    </script>
 </body>
+
 </html>
